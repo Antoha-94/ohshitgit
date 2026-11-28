@@ -1,3 +1,11 @@
+> **Эта копия репозитория переехала.** Актуальная копия: https://github.com/AnthonyFPN/ohshitgit
+>
+> **This copy of the repository has moved.** The current copy is: https://github.com/AnthonyFPN/ohshitgit
+>
+> Официальный проект Oh Shit, Git!?! остаётся здесь: https://github.com/ksylor/ohshitgit
+>
+> The official Oh Shit, Git!?! project remains at: https://github.com/ksylor/ohshitgit
+
 # The official home of Oh Shit, Git!?!
 https://ohshitgit.com/
 (and the swear-free version at Dangit, Git!?!
